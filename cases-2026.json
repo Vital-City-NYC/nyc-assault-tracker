@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "last_updated": "2026-11-09",
+  "last_updated": "2026-11-23",
   "note": "Compiled from NYC District Attorney press releases (Manhattan, Brooklyn, Bronx, Queens, Staten Island), federal prosecutor announcements, and reporting in NY Post, Daily News, NY Times, Gothamist, ABC7, NBC4, CBS2, Patch, and amNY. Entries are de-duplicated where a single defendant appears in multiple reports; the same defendant may appear on multiple dates when separate events (arrest, indictment, conviction) are reported. A small number of entries point to a DA press-release index rather than a case-specific permalink because the DA website's indexed permalinks could not be confirmed at compile time; readers can verify via the DA's dated press-release archive.",
   "cases": [
     {
@@ -1346,7 +1346,47 @@
       "borough": "Queens",
       "summary": "Elvin Rivera, 57, of Flushing, was indicted on a 12-count charge including manslaughter, vehicular manslaughter and assault in the second degree. Prosecutors allege he drove a pickup while impaired by cocaine and THC, ran a stop sign on 32nd Avenue on October 11, and struck a 1-year-old boy in a stroller, who died.",
       "source_url": "https://queensda.org/flushing-driver-indicted-on-manslaughter-and-dwi-charges-for-killing-baby-in-stroller/"
+    },
+    {
+      "n": 169,
+      "name": "Kejaun Dehaney",
+      "date": "2026-11-12",
+      "borough": "Bronx",
+      "summary": "Kejaun Dehaney, 28, of Stroudsburg, Pennsylvania, was sentenced to 33 years to life in prison for the April 2021 shooting of Gabriel Casso in the Bronx, after a jury convicted him of second-degree murder and first-degree assault. Abdou Jallow, 67, a passerby who was shot in the gunfire with police, died in 2022. Dehaney's co-defendant, Hassan Maxwell, was sentenced to 25 years after pleading guilty.",
+      "source_url": "https://www.bronxda.nyc.gov/downloads/pdf/pr/2026/99-2026-Kejuan-Dehaney-Sentenced.pdf"
+    },
+    {
+      "n": 170,
+      "name": "Steven Sylvester",
+      "date": "2026-11-16",
+      "borough": "Manhattan",
+      "summary": "Steven Sylvester, 36, was sentenced to 15 years in state prison for firing a gun on a crowded 4 train at the 86th Street and Lexington Avenue station on June 2, 2024, wounding a bystander. He pleaded guilty to attempted first-degree assault and second-degree criminal possession of a weapon.",
+      "source_url": "https://manhattanda.org/d-a-bragg-announces-sentencing-of-steven-sylvester-for-upper-east-side-subway-shooting/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=d-a-bragg-announces-sentencing-of-steven-sylvester-for-upper-east-side-subway-shooting"
+    },
+    {
+      "n": 171,
+      "name": "Chalim Perry",
+      "date": "2026-11-17",
+      "borough": "Bronx",
+      "summary": "Chalim Perry, 23, was sentenced to five years in prison for his role in a July 22, 2024 gang shooting at the Patterson Houses in the Bronx that struck an 18-year-old target, a 67-year-old bystander and a NYCHA employee. He pleaded guilty to second-degree attempted murder and second-degree conspiracy, and prosecutors said he bragged about the shooting in a YouTube video.",
+      "source_url": "https://www.bronxda.nyc.gov/downloads/pdf/pr/2026/100-Chalim-Perry-sentenced.pdf"
+    },
+    {
+      "n": 172,
+      "name": "Rashaun Donovan",
+      "date": "2026-11-17",
+      "borough": "Queens",
+      "summary": "Rashaun Donovan, 48, of South Jamaica, was indicted on attempted murder, assault and weapons charges for allegedly stabbing his 23-year-old nephew in the shoulder and his sister's 39-year-old boyfriend in a South Ozone Park home on October 23. Prosecutors say Donovan broke into his nephew's bedroom holding two kitchen knives and attacked both men unprovoked. He was arraigned in Queens Supreme Court and is due back in court December 15.",
+      "source_url": "https://queensda.org/south-jamaica-man-indicted-for-attempted-murder-for-stabbing-nephew/"
+    },
+    {
+      "n": 173,
+      "name": "Matthew Walker",
+      "date": "2026-11-19",
+      "borough": "Brooklyn",
+      "summary": "Matthew Walker, 23, was sentenced to 15 years in prison after being convicted of first- and second-degree assault for a June 2025 attack outside an East Flatbush home. Prosecutors said he struck a woman with a metal fence and threw a piece of cement at a 64-year-old relative's head, leaving the man in a coma.",
+      "source_url": "https://www.brooklynda.org/2026/11/19/east-flatbush-man-sentenced-to-15-years-in-prison-for-brutal-attack-that-left-victim-in-coma/"
     }
   ],
-  "last_scan_date": "2026-11-09"
+  "last_scan_date": "2026-11-23"
 }
