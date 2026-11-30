@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "last_updated": "2026-11-23",
+  "last_updated": "2026-11-30",
   "note": "Compiled from NYC District Attorney press releases (Manhattan, Brooklyn, Bronx, Queens, Staten Island), federal prosecutor announcements, and reporting in NY Post, Daily News, NY Times, Gothamist, ABC7, NBC4, CBS2, Patch, and amNY. Entries are de-duplicated where a single defendant appears in multiple reports; the same defendant may appear on multiple dates when separate events (arrest, indictment, conviction) are reported. A small number of entries point to a DA press-release index rather than a case-specific permalink because the DA website's indexed permalinks could not be confirmed at compile time; readers can verify via the DA's dated press-release archive.",
   "cases": [
     {
@@ -1381,12 +1381,36 @@
     },
     {
       "n": 173,
+      "name": "Johvanny Young",
+      "date": "2026-11-19",
+      "borough": "Queens",
+      "summary": "Johvanny Young, 20, of Jamaica, pleaded guilty to predatory sexual assault, rape and robbery over two 2023 massage parlor robberies, including a knifepoint rape in Jamaica. He also pleaded guilty to second-degree assault and other charges tied to a 2023 Jamaica Hills robbery and a 2024 gunpoint carjacking in Corona. He is expected to be sentenced to 13 years to life on January 11, 2027.",
+      "source_url": "https://queensda.org/queens-man-pleads-guilty-to-predatory-sexual-assault-and-robbery-for-two-knifepoint-massage-parlor-robberies/"
+    },
+    {
+      "n": 174,
+      "name": "Jonathan Velez",
+      "date": "2026-11-19",
+      "borough": "Queens",
+      "summary": "A Brooklyn man was convicted by a Queens jury of first-degree assault for punching his cousin, Manuel Rivera, unconscious on Rockaway Boulevard in Ozone Park in August 2025. Rivera was then run over by a passing vehicle and gravely injured. Sentencing is set for January 13, 2027.",
+      "source_url": "https://queensda.org/brooklyn-man-convicted-of-near-fatal-assault-on-cousin/"
+    },
+    {
+      "n": 175,
       "name": "Matthew Walker",
       "date": "2026-11-19",
       "borough": "Brooklyn",
       "summary": "Matthew Walker, 23, was sentenced to 15 years in prison after being convicted of first- and second-degree assault for a June 2025 attack outside an East Flatbush home. Prosecutors said he struck a woman with a metal fence and threw a piece of cement at a 64-year-old relative's head, leaving the man in a coma.",
       "source_url": "https://www.brooklynda.org/2026/11/19/east-flatbush-man-sentenced-to-15-years-in-prison-for-brutal-attack-that-left-victim-in-coma/"
+    },
+    {
+      "n": 176,
+      "name": "Justin Mercado",
+      "date": "2026-11-25",
+      "borough": "Brooklyn",
+      "summary": "Justin Mercado, 22, of Staten Island, was indicted on charges including second-degree manslaughter and second-degree assault after allegedly driving about 55 mph in a 25-mph zone, running a red light, and striking 28-year-old Jiayi Zheng in a Sunset Park crosswalk on August 29, 2026. Zheng died at NYU Langone Hospital–Brooklyn, and prosecutors say Mercado fled the scene.",
+      "source_url": "https://www.brooklynda.org/2026/11/25/staten-island-man-indicted-for-reckless-manslaughter-in-hit-and-run-death-of-young-nurse-in-sunset-park/"
     }
   ],
-  "last_scan_date": "2026-11-23"
+  "last_scan_date": "2026-11-30"
 }
