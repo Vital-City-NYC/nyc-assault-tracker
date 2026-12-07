@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-07",
   "note": "Compiled from NYC District Attorney press releases (Manhattan, Brooklyn, Bronx, Queens, Staten Island), federal prosecutor announcements, and reporting in NY Post, Daily News, NY Times, Gothamist, ABC7, NBC4, CBS2, Patch, and amNY. Entries are de-duplicated where a single defendant appears in multiple reports; the same defendant may appear on multiple dates when separate events (arrest, indictment, conviction) are reported. A small number of entries point to a DA press-release index rather than a case-specific permalink because the DA website's indexed permalinks could not be confirmed at compile time; readers can verify via the DA's dated press-release archive.",
   "cases": [
     {
@@ -1410,7 +1410,31 @@
       "borough": "Brooklyn",
       "summary": "Justin Mercado, 22, of Staten Island, was indicted on charges including second-degree manslaughter and second-degree assault after allegedly driving about 55 mph in a 25-mph zone, running a red light, and striking 28-year-old Jiayi Zheng in a Sunset Park crosswalk on August 29, 2026. Zheng died at NYU Langone Hospital–Brooklyn, and prosecutors say Mercado fled the scene.",
       "source_url": "https://www.brooklynda.org/2026/11/25/staten-island-man-indicted-for-reckless-manslaughter-in-hit-and-run-death-of-young-nurse-in-sunset-park/"
+    },
+    {
+      "n": 177,
+      "name": "Minlan Cai, Shu Ding, Jin Cai",
+      "date": "2026-12-01",
+      "borough": "Queens",
+      "summary": "Three Flushing defendants were indicted on assault charges for allegedly performing two breast implant surgeries on a 53-year-old woman without medical licenses at a Flushing office. The victim allegedly had only local anesthesia, and a licensed surgeon later had to correct the damage.",
+      "source_url": "https://queensda.org/trio-indicted-on-assault-charges-for-operating-on-a-woman-without-medical-licenses/"
+    },
+    {
+      "n": 178,
+      "name": "Jay Leon",
+      "date": "2026-12-02",
+      "borough": "Bronx",
+      "summary": "A 32-year-old Bronx man was indicted on manslaughter and second-degree assault charges after allegedly fleeing an NYPD traffic stop and crashing near Spofford Avenue and Drake Street on May 10, 2023. The crash killed a 31-year-old passenger who was ejected from the car and seriously injured a 29-year-old passenger. Prosecutors say vehicle data showed the car was traveling up to 90 miles per hour before impact.",
+      "source_url": "https://www.bronxda.nyc.gov/downloads/pdf/pr/2026/104-2026-Jay-Leon-Indicted-For-Manslaughter.pdf"
+    },
+    {
+      "n": 179,
+      "name": "Kenneth Miller, 36",
+      "date": "2026-12-03",
+      "borough": "Manhattan",
+      "summary": "Kenneth Miller, 36, was sentenced to 14 years to life in prison for sexually assaulting three women who were jogging along the Hudson River Greenway in Upper Manhattan in September 2022. He pleaded guilty in July 2026 to three counts of first-degree sexual abuse and one count of second-degree assault, among other charges. Prosecutors said he punched one victim in the face and hit her head against a hard surface after dragging her into a stairwell at knifepoint.",
+      "source_url": "https://manhattanda.org/d-a-bragg-man-sentenced-to-14-to-life-for-sexually-assaulting-three-joggers-in-manhattan-park/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=d-a-bragg-man-sentenced-to-14-to-life-for-sexually-assaulting-three-joggers-in-manhattan-park"
     }
   ],
-  "last_scan_date": "2026-11-30"
+  "last_scan_date": "2026-12-07"
 }
