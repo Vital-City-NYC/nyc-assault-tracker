@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-14",
   "note": "Compiled from NYC District Attorney press releases (Manhattan, Brooklyn, Bronx, Queens, Staten Island), federal prosecutor announcements, and reporting in NY Post, Daily News, NY Times, Gothamist, ABC7, NBC4, CBS2, Patch, and amNY. Entries are de-duplicated where a single defendant appears in multiple reports; the same defendant may appear on multiple dates when separate events (arrest, indictment, conviction) are reported. A small number of entries point to a DA press-release index rather than a case-specific permalink because the DA website's indexed permalinks could not be confirmed at compile time; readers can verify via the DA's dated press-release archive.",
   "cases": [
     {
@@ -1333,6 +1333,14 @@
     },
     {
       "n": 167,
+      "name": "Angel Carrasco",
+      "date": "2026-11-04",
+      "borough": "Bronx",
+      "summary": "A Bronx man, Angel Carrasco, 31, was indicted on murder and attempted murder charges after allegedly forcing his ex-girlfriend, Nathaly Ramirez, 23, and their eight-month-old daughter to fall from a 15th-floor balcony in October 2026. Ramirez died, and the infant remains hospitalized with critical injuries.",
+      "source_url": "https://www.bronxda.nyc.gov/downloads/pdf/pr/2026/96-2026-Indictment-Angel-Carrasco-Murder.pdf"
+    },
+    {
+      "n": 168,
       "name": "Christopher Joseph",
       "date": "2026-11-04",
       "borough": "Bronx",
@@ -1340,7 +1348,7 @@
       "source_url": "https://www.bronxda.nyc.gov/downloads/pdf/pr/2026/97-2026-Christopher-Joseph-Sentenced.pdf"
     },
     {
-      "n": 168,
+      "n": 169,
       "name": "Elvin Rivera",
       "date": "2026-11-06",
       "borough": "Queens",
@@ -1348,7 +1356,7 @@
       "source_url": "https://queensda.org/flushing-driver-indicted-on-manslaughter-and-dwi-charges-for-killing-baby-in-stroller/"
     },
     {
-      "n": 169,
+      "n": 170,
       "name": "Kejaun Dehaney",
       "date": "2026-11-12",
       "borough": "Bronx",
@@ -1356,7 +1364,7 @@
       "source_url": "https://www.bronxda.nyc.gov/downloads/pdf/pr/2026/99-2026-Kejuan-Dehaney-Sentenced.pdf"
     },
     {
-      "n": 170,
+      "n": 171,
       "name": "Steven Sylvester",
       "date": "2026-11-16",
       "borough": "Manhattan",
@@ -1364,7 +1372,7 @@
       "source_url": "https://manhattanda.org/d-a-bragg-announces-sentencing-of-steven-sylvester-for-upper-east-side-subway-shooting/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=d-a-bragg-announces-sentencing-of-steven-sylvester-for-upper-east-side-subway-shooting"
     },
     {
-      "n": 171,
+      "n": 172,
       "name": "Chalim Perry",
       "date": "2026-11-17",
       "borough": "Bronx",
@@ -1372,7 +1380,7 @@
       "source_url": "https://www.bronxda.nyc.gov/downloads/pdf/pr/2026/100-Chalim-Perry-sentenced.pdf"
     },
     {
-      "n": 172,
+      "n": 173,
       "name": "Rashaun Donovan",
       "date": "2026-11-17",
       "borough": "Queens",
@@ -1380,7 +1388,7 @@
       "source_url": "https://queensda.org/south-jamaica-man-indicted-for-attempted-murder-for-stabbing-nephew/"
     },
     {
-      "n": 173,
+      "n": 174,
       "name": "Johvanny Young",
       "date": "2026-11-19",
       "borough": "Queens",
@@ -1388,7 +1396,7 @@
       "source_url": "https://queensda.org/queens-man-pleads-guilty-to-predatory-sexual-assault-and-robbery-for-two-knifepoint-massage-parlor-robberies/"
     },
     {
-      "n": 174,
+      "n": 175,
       "name": "Jonathan Velez",
       "date": "2026-11-19",
       "borough": "Queens",
@@ -1396,7 +1404,7 @@
       "source_url": "https://queensda.org/brooklyn-man-convicted-of-near-fatal-assault-on-cousin/"
     },
     {
-      "n": 175,
+      "n": 176,
       "name": "Matthew Walker",
       "date": "2026-11-19",
       "borough": "Brooklyn",
@@ -1404,7 +1412,7 @@
       "source_url": "https://www.brooklynda.org/2026/11/19/east-flatbush-man-sentenced-to-15-years-in-prison-for-brutal-attack-that-left-victim-in-coma/"
     },
     {
-      "n": 176,
+      "n": 177,
       "name": "Justin Mercado",
       "date": "2026-11-25",
       "borough": "Brooklyn",
@@ -1412,7 +1420,7 @@
       "source_url": "https://www.brooklynda.org/2026/11/25/staten-island-man-indicted-for-reckless-manslaughter-in-hit-and-run-death-of-young-nurse-in-sunset-park/"
     },
     {
-      "n": 177,
+      "n": 178,
       "name": "Minlan Cai, Shu Ding, Jin Cai",
       "date": "2026-12-01",
       "borough": "Queens",
@@ -1420,7 +1428,7 @@
       "source_url": "https://queensda.org/trio-indicted-on-assault-charges-for-operating-on-a-woman-without-medical-licenses/"
     },
     {
-      "n": 178,
+      "n": 179,
       "name": "Jay Leon",
       "date": "2026-12-02",
       "borough": "Bronx",
@@ -1428,13 +1436,69 @@
       "source_url": "https://www.bronxda.nyc.gov/downloads/pdf/pr/2026/104-2026-Jay-Leon-Indicted-For-Manslaughter.pdf"
     },
     {
-      "n": 179,
+      "n": 180,
       "name": "Kenneth Miller, 36",
       "date": "2026-12-03",
       "borough": "Manhattan",
       "summary": "Kenneth Miller, 36, was sentenced to 14 years to life in prison for sexually assaulting three women who were jogging along the Hudson River Greenway in Upper Manhattan in September 2022. He pleaded guilty in July 2026 to three counts of first-degree sexual abuse and one count of second-degree assault, among other charges. Prosecutors said he punched one victim in the face and hit her head against a hard surface after dragging her into a stairwell at knifepoint.",
       "source_url": "https://manhattanda.org/d-a-bragg-man-sentenced-to-14-to-life-for-sexually-assaulting-three-joggers-in-manhattan-park/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=d-a-bragg-man-sentenced-to-14-to-life-for-sexually-assaulting-three-joggers-in-manhattan-park"
+    },
+    {
+      "n": 181,
+      "name": "Sayed Mohassib",
+      "date": "2026-12-07",
+      "borough": "Brooklyn",
+      "summary": "Sayed Mohassib, 27, of Bensonhurst, was arraigned on an indictment charging second-degree murder, tampering with physical evidence and fourth-degree criminal possession of a weapon. Prosecutors allege he fatally stabbed jogger Katie Suarez, 28, in the neck along the Shore Parkway Greenway in Bath Beach on October 30, 2026.",
+      "source_url": "https://www.brooklynda.org/2026/12/07/brooklyn-man-arraigned-on-murder-and-other-charges-in-fatal-stabbing-of-jogger-along-shore-parkway-greenway/"
+    },
+    {
+      "n": 182,
+      "name": "Alexander Florentino",
+      "date": "2026-12-09",
+      "borough": "Manhattan",
+      "summary": "Alexander Florentino, 25, was indicted on murder and assault charges for allegedly strangling and sexually abusing 62-year-old Jin Yu in her Chinatown apartment on November 20, 2026, and she later died at a hospital. He is also accused of bashing a 66-year-old friend of Ms. Yu over the head with a beer bottle, strangling him and throwing him down a flight of stairs.",
+      "source_url": "https://manhattanda.org/d-a-bragg-announces-upgraded-charges-in-chinatown-murder-burglary/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=d-a-bragg-announces-upgraded-charges-in-chinatown-murder-burglary"
+    },
+    {
+      "n": 183,
+      "name": "Dawit Hatch",
+      "date": "2026-12-09",
+      "borough": "Queens",
+      "summary": "A Rikers Island inmate, Dawit Hatch, 25, was indicted on second-degree assault and related charges for allegedly punching a Department of Correction officer multiple times in a common area of the Eric M. Taylor Center on October 25, 2026. The officer suffered a broken jaw that required surgery and has not been able to return to work.",
+      "source_url": "https://www.bronxda.nyc.gov/downloads/pdf/pr/2026/107-2026-Dawit-Hatch-Indicted.pdf"
+    },
+    {
+      "n": 184,
+      "name": "Orlando Montalvo",
+      "date": "2026-12-09",
+      "borough": "Queens",
+      "summary": "Orlando Montalvo, 57, of Whitestone, was indicted on charges including attempted murder in the first degree and attempted assault in the first degree. Prosecutors say he fired a pre-charged pneumatic air rifle at NYPD officers during a roughly two-hour standoff in Whitestone on December 2, 2026.",
+      "source_url": "https://queensda.org/whitestone-man-charged-with-attempted-murder-after-police-standoff/"
+    },
+    {
+      "n": 185,
+      "name": "CHRISTOPHER LI",
+      "date": "2026-12-10",
+      "borough": "Manhattan",
+      "summary": "Christopher Li, 30, was indicted on charges including attempted first-degree assault for allegedly assaulting four people without provocation within about 10 minutes in Lower Manhattan on November 22, 2026. The alleged attacks included stabbing a woman with a pen, punching two women, and stabbing a 56-year-old man in the head with a broken beer bottle, requiring over 20 stitches.",
+      "source_url": "https://manhattanda.org/d-a-bragg-announces-indictment-for-four-unprovoked-assaults-within-10-minutes/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=d-a-bragg-announces-indictment-for-four-unprovoked-assaults-within-10-minutes"
+    },
+    {
+      "n": 186,
+      "name": "Deshawn Prendergast",
+      "date": "2026-12-10",
+      "borough": "Bronx",
+      "summary": "A 29-year-old Bronx man has been indicted on manslaughter, criminally negligent homicide, and second-degree assault charges over a December 2025 crash on East 222nd Street. Prosecutors allege he was driving up to 93 mph, struck pedestrian Shariq Bryant, 27, at about 70 mph, and fled the scene, and Bryant died at a hospital. The defendant is presumed innocent until proven guilty.",
+      "source_url": "https://www.bronxda.nyc.gov/downloads/pdf/pr/2026/108-2026-Deshawn-Prendergast-Indicted.pdf"
+    },
+    {
+      "n": 187,
+      "name": "Miguel Jiraud, 32",
+      "date": "2026-12-10",
+      "borough": "Manhattan",
+      "summary": "A Manhattan jury convicted Miguel Jiraud of attempted murder, first-degree robbery, and first-degree assault for attacking a 44-year-old woman on her bike on Randall's Island on May 16, 2025. Prosecutors say he bashed her head and face with a blunt object, dragged her to the shoreline, stole her bike and threw it into the Harlem River. He is scheduled to be sentenced on January 11, 2027.",
+      "source_url": "https://manhattanda.org/d-a-bragg-announces-all-count-trial-conviction-of-miguel-jiraud-for-brutal-randalls-island-attack-on-biker/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=d-a-bragg-announces-all-count-trial-conviction-of-miguel-jiraud-for-brutal-randalls-island-attack-on-biker"
     }
   ],
-  "last_scan_date": "2026-12-07"
+  "last_scan_date": "2026-12-14"
 }
